@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coffee: #4A3025;
+  --color-walnut: #38251D;
+  --color-earthy: #795640;
+  --color-beige: #E9DCC8;
+  --color-cream: #F7F1E7;
+  --color-sand: #D7C2A5;
+  --color-gold: #B08A55;
+  --color-softwhite: #FFFDF8;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F7F1E7;
+    color: #38251D;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #B08A55;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle handmade-paper sandstone grain overlay for architectural depth */
+.paper-grain {
+  background-image: radial-gradient(rgba(74, 48, 37, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.dark-grain {
+  background-image: radial-gradient(rgba(233, 220, 200, 0.045) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Smooth reduced-motion respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
