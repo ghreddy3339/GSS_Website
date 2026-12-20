@@ -31,8 +31,16 @@ for (let i = 0; i < args.length; i++) {
   }
 }
 
-const nextBin = path.resolve(process.cwd(), 'node_modules/.bin/next');
-const child = spawn(nextBin, ['dev', '-H', host, '-p', String(port)], {
+const nextBin = path.resolve(
+  process.cwd(),
+  'node_modules/next/dist/bin/next'
+);
+const child = spawn(process.execPath, [
+  nextBin,
+  'dev',
+  '-H', host,
+  '-p', String(port)
+], {
   stdio: 'inherit',
   env: { ...process.env, NODE_ENV: 'development', NEXT_TELEMETRY_DISABLED: '1' },
 });

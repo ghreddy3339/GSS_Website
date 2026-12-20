@@ -214,7 +214,7 @@ export const Admissions: React.FC<AdmissionsProps> = ({ prefillMessage, onClearP
             </div>
 
             <div className="mt-10 pt-7 border-t border-[#D7C2A5]/20 space-y-2 text-xs font-sans tracking-[0.14em] uppercase text-[#D7C2A5]/80">
-              <p>Ekacharya Gurukulam · Admissions Desk</p>
+              <p>Ekacharya Foundation · Admissions Desk</p>
               <p className="normal-case tracking-normal text-[#E9DCC8]/75">
                 All programme dates, schedules, and admission formalities are communicated directly
                 upon enquiry.
@@ -248,7 +248,7 @@ export const Admissions: React.FC<AdmissionsProps> = ({ prefillMessage, onClearP
                       {submittedRecord.childName}
                     </span>{' '}
                     (Class {submittedRecord.currentClass}, Age {submittedRecord.age}) has been
-                    recorded. Our team at Ekacharya Gurukulam will reach out to you via{' '}
+                    recorded. Our team at Ekacharya Foundation will reach out to you via{' '}
                     <span className="text-[#FFFDF8]">{submittedRecord.email}</span> or{' '}
                     <span className="text-[#FFFDF8]">{submittedRecord.mobileNumber}</span> with
                     further details.
@@ -473,7 +473,7 @@ export const Admissions: React.FC<AdmissionsProps> = ({ prefillMessage, onClearP
 
                   <div className="mt-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <p className="text-xs text-[#D7C2A5]/75 font-sans">
-                      Your enquiry is handled confidentially by Ekacharya Gurukulam.
+                      Your enquiry is handled confidentially by Ekacharya Foundation.
                     </p>
                     <button
                       type="submit"

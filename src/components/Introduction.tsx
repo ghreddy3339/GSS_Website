@@ -47,7 +47,7 @@ export const Introduction: React.FC<IntroductionProps> = ({ onDiscoverActivities
                 fearless.”
               </p>
               <footer className="mt-2.5 text-xs font-sans tracking-[0.18em] uppercase text-[#795640]">
-                The Gurukula Ethos · Ekacharya Gurukulam
+                The Gurukula Ethos · Ekacharya Foundation
               </footer>
             </blockquote>
 

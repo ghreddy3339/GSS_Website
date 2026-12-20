@@ -34,7 +34,7 @@ export const ContactView: React.FC = () => {
                   Campus Location
                 </p>
                 <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#38251D]">
-                  Finding Ekacharya Gurukulam
+                  Finding Ekacharya Foundation
                 </h2>
                 <HeritageDivider align="left" tone="light" className="mt-4" />
               </div>
@@ -127,7 +127,7 @@ export const ContactView: React.FC = () => {
                     Campus Map Placeholder
                   </p>
                   <h3 className="mt-1.5 font-serif text-2xl sm:text-3xl font-semibold text-[#38251D]">
-                    Ekacharya Gurukulam
+                    Ekacharya Foundation
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-[#4A3025]/88 font-sans">
                     Official campus location pin and route directions will be published here once

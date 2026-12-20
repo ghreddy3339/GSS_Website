@@ -699,7 +699,7 @@ export const ADMISSION_INFO_ITEMS: AdmissionInfoItem[] = [
     number: '03',
     title: 'Registration Process',
     summary:
-      'A personal, transparent admissions pathway guided by the Ekacharya Gurukulam office.',
+      'A personal, transparent admissions pathway guided by the Ekacharya Foundation office.',
     details: [
       'Step 1: Submit the Admissions Enquiry Form below with parent and child details.',
       'Step 2: Receive a personal consultation regarding cohort fit, schedule, and orientation.',
@@ -710,7 +710,7 @@ export const ADMISSION_INFO_ITEMS: AdmissionInfoItem[] = [
     number: '04',
     title: 'Fee Information',
     summary:
-      'Official fee details are communicated directly by Ekacharya Gurukulam prior to enrolment confirmation.',
+      'Official fee details are communicated directly by Ekacharya Foundation prior to enrolment confirmation.',
     details: [
       'Official fee structure placeholder — updated batch-wise by the Admissions Office.',
       'Please submit an enquiry below to receive the official prospectus and contribution schedule.',
@@ -738,7 +738,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'What is Gurukula Samskriti Shibir?',
     answer:
-      'Gurukula Samskriti Shibir (GSS), presented by Ekacharya Gurukulam, is an immersive holistic development programme inspired by traditional Indian Gurukula values. It brings together physical disciplines, classical arts, Vedic intellectual training, meditation, and practical life skills in a serene, screen-free environment.',
+      'Gurukula Samskriti Shibir (GSS), presented by Ekacharya Foundation, is an immersive holistic development programme inspired by traditional Indian Gurukula values. It brings together physical disciplines, classical arts, Vedic intellectual training, meditation, and practical life skills in a serene, screen-free environment.',
   },
   {
     question: 'Who can participate?',
@@ -753,7 +753,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Where is the programme conducted?',
     answer:
-      'The programme is hosted in an authentic Gurukulam environment curated by Ekacharya Gurukulam, offering open courtyards, natural surroundings, and dedicated spaces for physical, artistic, and contemplative practice. Specific venue and schedule details for upcoming batches are shared directly with parents upon enquiry.',
+      'The programme is hosted in an authentic Gurukulam environment curated by Ekacharya Foundation, offering open courtyards, natural surroundings, and dedicated spaces for physical, artistic, and contemplative practice. Specific venue and schedule details for upcoming batches are shared directly with parents upon enquiry.',
   },
   {
     question: 'How can parents register?',

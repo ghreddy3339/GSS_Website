@@ -13,7 +13,7 @@ export const PhilosophyView: React.FC = () => {
   return (
     <>
       <PhilosophyManifestoIntro
-        kicker="THE PHILOSOPHY OF EKACHARYA GURUKULAM"
+        kicker="THE PHILOSOPHY OF EKACHARYA FOUNDATION"
         statementLines={[
           'True Education Shapes',
           'Not Just What We Know,',

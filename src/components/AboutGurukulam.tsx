@@ -24,7 +24,7 @@ export const AboutGurukulam: React.FC<AboutGurukulamProps> = ({ onEnquireClick }
                 <ResilientImage
                   src={IMAGES.yogaMeditation}
                   alt="Students seated in disciplined sunrise meditation inside a traditional stone-pillared Gurukulam courtyard"
-                  fallbackTitle="Ekacharya Gurukulam"
+                  fallbackTitle="Ekacharya Foundation"
                   className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.03]"
                 />
               </div>
@@ -42,7 +42,7 @@ export const AboutGurukulam: React.FC<AboutGurukulamProps> = ({ onEnquireClick }
             <div className="flex items-center gap-3 mb-4 text-[#795640]">
               <GurukulaEmblem className="w-8 h-8 text-[#4A3025]" />
               <span className="text-xs font-sans font-bold tracking-[0.22em] uppercase">
-                About Ekacharya Gurukulam
+                About Ekacharya Foundation
               </span>
             </div>
 
@@ -53,7 +53,7 @@ export const AboutGurukulam: React.FC<AboutGurukulamProps> = ({ onEnquireClick }
 
             <div className="mt-7 space-y-5 text-base sm:text-[1.0625rem] leading-[1.82] text-[#4A3025] font-sans max-w-[62ch]">
               <p>
-                Ekacharya Gurukulam is rooted in the vision of nurturing individuals through the
+                Ekacharya Foundation is rooted in the vision of nurturing individuals through the
                 integration of Bharatiya Samskriti, traditional wisdom and holistic education.
               </p>
               <p>
