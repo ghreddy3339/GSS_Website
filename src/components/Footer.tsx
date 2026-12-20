@@ -18,7 +18,7 @@ export const Footer: React.FC<FooterProps> = ({ onEnquireClick }) => {
 
   const handleSocialClick = (platform: string) => {
     setChannelNotice(
-      `Official Ekacharya Gurukulam ${platform} updates will be linked here upon launch.`
+      `Official Ekacharya Foundation ${platform} updates will be linked here upon launch.`
     );
   };
 
@@ -35,7 +35,7 @@ export const Footer: React.FC<FooterProps> = ({ onEnquireClick }) => {
               <GurukulaEmblem className="w-11 h-11 text-[#E9DCC8] shrink-0 transition-transform duration-200 group-hover:scale-105" />
               <div>
                 <p className="font-serif text-xl font-semibold tracking-[0.12em] uppercase text-[#FFFDF8]">
-                  Ekacharya Gurukulam
+                  Ekacharya Foundation
                 </p>
                 <p className="text-xs font-sans tracking-[0.18em] uppercase text-[#B08A55] mt-0.5">
                   Gurukula Samskriti Shibir
@@ -63,7 +63,7 @@ export const Footer: React.FC<FooterProps> = ({ onEnquireClick }) => {
                   key={label}
                   type="button"
                   onClick={() => handleSocialClick(label)}
-                  aria-label={`Ekacharya Gurukulam ${label}`}
+                  aria-label={`Ekacharya Foundation ${label}`}
                   className="inline-flex items-center justify-center w-10 h-10 rounded-sm border border-[#D7C2A5]/30 text-[#E9DCC8] hover:border-[#B08A55] hover:bg-[#4A3025] hover:text-[#FFFDF8] transition-colors cursor-pointer"
                 >
                   <Icon className="w-4 h-4" aria-hidden="true" />
@@ -122,7 +122,7 @@ export const Footer: React.FC<FooterProps> = ({ onEnquireClick }) => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-[#B08A55] mt-1 shrink-0" aria-hidden="true" />
                 <span>
-                  Ekacharya Gurukulam Campus
+                  Ekacharya Foundation Campus
                   <br />
                   <span className="text-[#D7C2A5]/75 text-xs">
                     Official campus address details to be updated
@@ -165,7 +165,7 @@ export const Footer: React.FC<FooterProps> = ({ onEnquireClick }) => {
 
         {/* Bottom Copyright Row */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-[#D7C2A5]/75">
-          <p>© {new Date().getFullYear()} Ekacharya Gurukulam. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Ekacharya Foundation. All rights reserved.</p>
           <p className="tracking-[0.14em] uppercase text-[#B08A55]">
             Gurukula Samskriti Shibir
           </p>

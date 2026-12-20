@@ -6,6 +6,7 @@ import { BackToTop } from '@/components/BackToTop';
 import { Footer } from '@/components/Footer';
 import { LightboxModal } from '@/components/Gallery';
 import { Navbar } from '@/components/Navbar';
+import { WhatsAppButton } from '@/components/WhatsAppButton';
 import { SiteProvider, useSite } from '@/context/SiteContext';
 
 const ShellInner: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -25,6 +26,8 @@ const ShellInner: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       <Footer onEnquireClick={handleEnquireClick} />
 
       <BackToTop />
+
+      <WhatsAppButton />
 
       {lightboxState && (
         <LightboxModal

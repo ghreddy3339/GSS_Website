@@ -45,7 +45,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick, onEnquireClick }) =>
       {/* Main Editorial Hero Content */}
       <div className="relative z-10 mx-auto max-w-4xl px-6 sm:px-10 py-20 sm:py-24 text-center">
         <p className="text-xs sm:text-[13px] font-sans font-bold tracking-[0.26em] uppercase text-[#E9DCC8]/90 mb-5">
-          Ekacharya Gurukulam
+          Ekacharya Foundation
         </p>
 
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] font-semibold tracking-[0.06em] text-[#FFFDF8] leading-[1.08]">

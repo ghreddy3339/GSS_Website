@@ -4,22 +4,22 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Gurukula Samskriti Shibir — Ekacharya Gurukulam',
-    template: '%s | Gurukula Samskriti Shibir — Ekacharya Gurukulam',
+    default: 'Gurukula Samskriti Shibir — Ekacharya Foundation',
+    template: '%s | Gurukula Samskriti Shibir — Ekacharya Foundation',
   },
   description:
-    'Inward Silence. Outward Dexterity. An immersive journey of self-discovery, discipline, and holistic development rooted in Bharatiya Samskriti by Ekacharya Gurukulam.',
+    'Inward Silence. Outward Dexterity. An immersive journey of self-discovery, discipline, and holistic development rooted in Bharatiya Samskriti by Ekacharya Foundation.',
   openGraph: {
-    title: 'Gurukula Samskriti Shibir — Ekacharya Gurukulam',
+    title: 'Gurukula Samskriti Shibir — Ekacharya Foundation',
     description:
-      'Inward Silence. Outward Dexterity. An immersive journey of self-discovery, discipline, and holistic development rooted in Bharatiya Samskriti by Ekacharya Gurukulam.',
+      'Inward Silence. Outward Dexterity. An immersive journey of self-discovery, discipline, and holistic development rooted in Bharatiya Samskriti by Ekacharya Foundation.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gurukula Samskriti Shibir — Ekacharya Gurukulam',
+    title: 'Gurukula Samskriti Shibir — Ekacharya Foundation',
     description:
-      'Inward Silence. Outward Dexterity. An immersive journey of self-discovery, discipline, and holistic development rooted in Bharatiya Samskriti by Ekacharya Gurukulam.',
+      'Inward Silence. Outward Dexterity. An immersive journey of self-discovery, discipline, and holistic development rooted in Bharatiya Samskriti by Ekacharya Foundation.',
   },
 };
 

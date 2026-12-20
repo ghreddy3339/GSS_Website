@@ -47,11 +47,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onEnquireClick }) => {
         <Link
           href="/"
           className="flex items-center gap-3 text-[#38251D] whitespace-nowrap shrink-0 group"
-          aria-label="Ekacharya Gurukulam — Gurukula Samskriti Shibir Home"
+          aria-label="Ekacharya Foundation — Gurukula Samskriti Shibir Home"
         >
           <GurukulaEmblem className="w-8 h-8 lg:w-9 lg:h-9 text-[#4A3025] transition-transform duration-200 group-hover:scale-105 shrink-0" />
           <span className="font-serif text-[1.05rem] sm:text-lg lg:text-[1.2rem] font-semibold tracking-[0.14em] text-[#38251D] whitespace-nowrap">
-            EKACHARYA GURUKULAM
+            EKACHARYA FOUNDATION
           </span>
         </Link>
 

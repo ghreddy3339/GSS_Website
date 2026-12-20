@@ -75,7 +75,7 @@ export const EditorialHeritageIntro: React.FC<EditorialHeritageIntroProps> = ({
 
             <div className="mt-10 pt-7 border-t border-[#D7C2A5] flex flex-col sm:flex-row sm:items-center justify-between gap-5 max-w-xl">
               <div className="text-xs font-sans tracking-[0.18em] uppercase text-[#795640]">
-                <span>Ekacharya Gurukulam</span>
+                <span>Ekacharya Foundation</span>
                 <span aria-hidden="true" className="mx-2 text-[#B08A55]">
                   ·
                 </span>
@@ -805,7 +805,7 @@ export const PersonalConnectionIntro: React.FC<PersonalConnectionIntroProps> = (
             className="lg:col-span-5"
           >
             <p className="text-xs font-sans font-bold tracking-[0.24em] uppercase text-[#795640]">
-              Ekacharya Gurukulam · Correspondence
+              Ekacharya Foundation · Correspondence
             </p>
             <h1 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold text-[#38251D] leading-[1.09]">
               We&apos;d Love to Hear From You.
@@ -828,7 +828,7 @@ export const PersonalConnectionIntro: React.FC<PersonalConnectionIntroProps> = (
                     Address
                   </dt>
                   <dd className="mt-1 text-sm text-[#38251D] font-sans leading-relaxed">
-                    Ekacharya Gurukulam Campus
+                    Ekacharya Foundation Campus
                     <span className="block text-xs text-[#795640] mt-0.5">
                       Official campus address details to be updated
                     </span>
@@ -883,10 +883,10 @@ export const PersonalConnectionIntro: React.FC<PersonalConnectionIntroProps> = (
                     type="button"
                     onClick={() =>
                       setChannelNotice(
-                        `Official Ekacharya Gurukulam ${label} updates will be linked here.`
+                        `Official Ekacharya Foundation ${label} updates will be linked here.`
                       )
                     }
-                    aria-label={`Ekacharya Gurukulam ${label}`}
+                    aria-label={`Ekacharya Foundation ${label}`}
                     className="inline-flex items-center justify-center w-10 h-10 bg-[#FFFDF8] border border-[#D7C2A5] text-[#4A3025] rounded-sm hover:border-[#4A3025] hover:bg-[#4A3025] hover:text-[#FFFDF8] transition-colors cursor-pointer"
                   >
                     <Icon className="w-4 h-4" aria-hidden="true" />
@@ -934,7 +934,7 @@ export const PersonalConnectionIntro: React.FC<PersonalConnectionIntroProps> = (
                     Thank You, {submittedName}
                   </h2>
                   <p className="mt-3 text-base leading-relaxed text-[#4A3025]/90 font-sans">
-                    We have received your message. Our team at Ekacharya Gurukulam will respond to
+                    We have received your message. Our team at Ekacharya Foundation will respond to
                     your correspondence shortly.
                   </p>
                   <button
@@ -1082,7 +1082,7 @@ export const PersonalConnectionIntro: React.FC<PersonalConnectionIntroProps> = (
                         rows={5}
                         value={formData.message}
                         onChange={handleChange}
-                        placeholder="Write your message or question for Ekacharya Gurukulam..."
+                        placeholder="Write your message or question for Ekacharya Foundation..."
                         aria-invalid={Boolean(errors.message)}
                         className={`${inputClass} resize-y ${
                           errors.message ? 'border-[#A64432]' : 'border-[#D7C2A5]'

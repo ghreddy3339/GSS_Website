@@ -19,7 +19,7 @@ export const AboutView: React.FC = () => {
       <EditorialHeritageIntro
         kicker="THE STORY OF EKACHARYA"
         heading="Preserving Wisdom. Preparing Generations."
-        paragraph="Ekacharya Gurukulam is rooted in the vision of nurturing individuals through the integration of Bharatiya Samskriti, traditional wisdom and holistic education. Through Gurukula Samskriti Shibir, we create meaningful learning experiences that connect children with cultural heritage, timeless values and practical abilities."
+        paragraph="Ekacharya Foundation is rooted in the vision of nurturing individuals through the integration of Bharatiya Samskriti, traditional wisdom and holistic education. Through Gurukula Samskriti Shibir, we create meaningful learning experiences that connect children with cultural heritage, timeless values and practical abilities."
         portraitImage={IMAGES.yogaMeditation}
         portraitAlt="Gurukula students seated in serene sunrise meditation within a stone-pillared courtyard"
         overlappingPhrase="Rooted in Bharatiya Samskriti"
@@ -63,7 +63,7 @@ export const AboutView: React.FC = () => {
               <p className="text-base sm:text-[1.0625rem] leading-[1.82] text-[#4A3025] font-sans max-w-[60ch]">
                 In the classical Indian Gurukula tradition, education was never isolated from daily
                 living. Character was forged through reverence, daily rhythm, physical mastery,
-                quiet contemplation, and shared fellowship. Ekacharya Gurukulam carries this ethos
+                quiet contemplation, and shared fellowship. Ekacharya Foundation carries this ethos
                 forward with warmth and clarity for today&apos;s generation.
               </p>
 
